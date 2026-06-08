@@ -269,7 +269,7 @@ class H5PDefaultStorage implements H5PFileStorage {
       ));
     }
 
-    return empty($files) ? NULL : $files;
+    return \count($files) !== 2 ? NULL : $files;
   }
 
   /**
